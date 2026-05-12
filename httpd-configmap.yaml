@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: httpd-index
+  namespace: gitops
+data:
+  index.html: |
+    <html>
+    <body>
+      <h1>Ini tampilan dari HTTPD dan nama saya Ranggi Muchnar</h1>
+    </body>
+    </html>
